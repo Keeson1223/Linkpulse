@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+reports/
+*.report.json
+*.report.md
+.DS_Store
+.vscode/
+.idea/
+*.log
+.agents/
