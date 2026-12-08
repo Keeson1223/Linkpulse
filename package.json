@@ -2,7 +2,7 @@
   "name": "linkpulse",
   "version": "0.1.0",
   "private": true,
-  "description": "这是我第一个TS项目",
+  "description": "LinkPulse 是一个命令行异步 URL / HTTP 接口健康巡检工具：给定一批待检测的目标配置，程序在受控并发上限下执行 HTTP 拨测，对可恢复错误按策略自动重试，最终输出清晰的终端健康报告，并支持将结构化报告导出为本地文件，通过合理的进程退出码反馈整体健康状态。",
   "scripts": {
     "dev": "tsx src/cli.ts",
     "typecheck": "tsc --noEmit",
